@@ -1,7 +1,7 @@
 import { Mail, Phone, Package } from "lucide-react";
 
 const WA_LINK = "https://wa.me/447375406134";
-const EMAIL = "sales@amen.store";
+const EMAIL = "sales@amenafrican.store";
 const PHONE = "+44 7375 406134";
 
 export default function WholesalePage() {
