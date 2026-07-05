@@ -62,7 +62,7 @@ const products: Product[] = [
     name: "Knorr Chicken Seasoning Cubes",
     description: "A kitchen essential — Knorr seasoning cubes bring authentic depth and savour to every dish.",
     category: "spices",
-    image: "/products/Knorr_Chicken_Seasoning_Cubes_ba…_202606091118.jpeg",
+    image: "/products/Knorr_Chicken_Seasoning_Cubes_baÔÇª_202606091118.jpeg",
     inStock: true,
   },
   {
@@ -70,7 +70,7 @@ const products: Product[] = [
     name: "Dunns River Seasoning",
     description: "The original all-purpose Caribbean seasoning blend, trusted by generations of home cooks.",
     category: "spices",
-    image: "/products/Dunns_River_Seasoning_plain_back…_202606091118.jpeg",
+    image: "/products/Dunns_River_Seasoning_plain_backÔÇª_202606091118.jpeg",
     inStock: true,
   },
   {
@@ -78,7 +78,7 @@ const products: Product[] = [
     name: "Tropical Sun Seasoning",
     description: "A premium blend of herbs and spices that captures the essence of African and Caribbean cooking.",
     category: "spices",
-    image: "/products/Tropical_Sun_Seasoning_plain_bac…_202606091118.jpeg",
+    image: "/products/Tropical_Sun_Seasoning_plain_bacÔÇª_202606091118.jpeg",
     inStock: true,
   },
   {
@@ -86,7 +86,7 @@ const products: Product[] = [
     name: "Jumbo Jollof Seasoning",
     description: "Specially formulated to give your jollof rice that iconic, restaurant-quality taste every time.",
     category: "spices",
-    image: "/products/Jumbo_Jollof_Seasoning_plain_bac…_202606091119.jpeg",
+    image: "/products/Jumbo_Jollof_Seasoning_plain_bacÔÇª_202606091119.jpeg",
     inStock: true,
   },
   {
@@ -230,7 +230,7 @@ const products: Product[] = [
     name: "Peak Milk (Evaporated)",
     description: "Peak full cream evaporated milk — perfect for enriching porridge, custard, pap, and tea.",
     category: "snacks",
-    image: "/products/Peak_Milk_packaging_plain_backgr…_202606091142.jpeg",
+    image: "/products/Peak_Milk_packaging_plain_backgrÔÇª_202606091142.jpeg",
     inStock: true,
   },
   {
